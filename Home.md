@@ -3,6 +3,8 @@ Welcome to the Playtrove wiki!
 
 Playtrove is a full-stack game discovery platform. Browse 342 games, play eight arcade games in the browser, and guess a new mystery game every day.
 
+It's also where I show my own games from itch.io, along with games from my partner studio, Blood Nexus Studio. Playtrove is how I bring my passion for gaming together with my computer science background.
+
 ## Features
 
 | Feature | What it does |
